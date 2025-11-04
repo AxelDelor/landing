@@ -1,0 +1,11 @@
+.btn {
+  text-decoration: none;
+  padding: 16px 24px;
+  color: white;
+  font-weight: bold;
+  border-radius: 32px;
+}
+
+.btn.btn-burlywood {
+  background-color:burlywood;
+}
